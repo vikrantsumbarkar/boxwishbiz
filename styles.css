@@ -18,3 +18,5 @@
 .diwali-home-banner p{margin:0 0 20px;color:rgba(255,255,255,.9);font-size:16px;line-height:1.5}
 .diwali-home-banner .btn{display:inline-block}
 @media(max-width:640px){.diwali-home-banner-inner{min-height:330px;background-position:62% center}.diwali-home-banner-copy{padding:34px 24px}.diwali-home-banner h2{font-size:30px}.diwali-home-banner p{font-size:15px}}
+
+.nav-catalogue{font-weight:800;color:var(--navy)}.nav-catalogue:hover{color:var(--brand-orange)}.nav-catalogue-short{display:none}@media(max-width:640px){.nav{gap:8px}.brand img{height:28px}.nav-links{gap:5px;font-size:11px;white-space:nowrap}.nav-links a:not(.nav-cta):not(.nav-catalogue){display:none}.nav-links .nav-catalogue{display:inline-flex;align-items:center;padding:7px 6px;border:1px solid var(--brand-orange);border-radius:7px;font-size:11px}.nav-catalogue-full{display:none}.nav-catalogue-short{display:inline}}@media(max-width:360px){.nav{gap:4px}.brand img{height:24px}.nav-links{gap:3px}.nav-links .nav-cta{font-size:9px;padding:6px}.nav-links .nav-catalogue{font-size:10px;padding:6px 5px}}
